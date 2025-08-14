@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Register for Anantya 2025</title>
+</head>
+<body>
+  <h1>Event Registration</h1>
+  <form action="thankyou.html" method="get">
+    <p>
+      <label for="fullname">Full Name: </label><br />
+      <input type="text" id="fullname" name="fullname" required />
+    </p>
+
+    <p>
+      <label for="email">Email: </label><br />
+      <input type="email" id="email" name="email" required />
+    </p>
+
+    <p>
+      <label for="phone">Phone Number: </label><br />
+      <input type="text" id="phone" name="phone" pattern="[0-9]{10}" title="10 digit number" required />
+    </p>
+
+    <p>
+      <label for="department">Department / Branch: </label><br />
+      <select id="department" name="department" required>
+        <option value="">Select</option>
+        <option>Computer Engineering</option>
+        <option>Information Technology</option>
+        <option>Electronics Engineering</option>
+        <option>Mechanical Engineering</option>
+        <option>Civil Engineering</option>
+        <option>Other</option>
+      </select>
+    </p>
+
+    <p>
+      <label for="year">Year of Study: </label><br />
+      <select id="year" name="year" required>
+        <option value="">Select</option>
+        <option>1st Year</option>
+        <option>2nd Year</option>
+        <option>3rd Year</option>
+        <option>4th Year</option>
+      </select>
+    </p>
+
+    <p>
+      <input type="submit" value="Submit" />
+    </p>
+  </form>
+
+  <p><a href="index.html">Home</a> | <a href="about.html">About</a></p>
+</body>
+</html>
